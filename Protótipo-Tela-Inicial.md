@@ -5,11 +5,6 @@
 <img width="418" height="738" alt="WhatsApp Image 2026-09-02 at 20 53 22" src="https://github.com/user-attachments/assets/5c772726-032c-4e6b-ade5-6baf99cabb74" />
 
 
-
-### Tela Dados Técnicos
-
-<img width="414" height="742" alt="WhatsApp Image 2026-09-02 at 20 54 30" src="https://github.com/user-attachments/assets/239fc77e-97c0-46b7-a9bf-4364e7514d20" />
-
 ### Tela Link afins
 <img width="419" height="741" alt="WhatsApp Image 2026-09-02 at 20 54 44" src="https://github.com/user-attachments/assets/86947573-5ee0-4a65-b213-9eef93faa9b3" />
 
