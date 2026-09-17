@@ -3,6 +3,8 @@
 <img width="413" height="741" alt="WhatsApp Image 2026-09-02 at 20 53 43" src="https://github.com/user-attachments/assets/0721ba7c-5415-4e22-aee5-59f675a429e7" />
 
 Explicação enredo:
+A tela apresenta o resumo da história do filme.
+
 - Scaffold ciar a extrutura basica da tela usaremos para mudar a cor do fundo
 - SingleChildScrollView usaremos pra criar uma barra de rolagem na tela
 - Text usaremos para criar o titulo e os textos da pagina
