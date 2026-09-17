@@ -3,6 +3,8 @@
 <img width="413" height="737" alt="WhatsApp Image 2026-09-02 at 20 54 15" src="https://github.com/user-attachments/assets/6b6eaa37-e0aa-42ad-b091-e488a57297b1" />
 
 Explicação tela curiosidades:
+A tela apresenta informações adicionais sobre o filme.
+
 - Scaffold ciar a extrutura basica da tela usaremos para mudar a cor do fundo
 - SingleChildScrollView usaremos pra criar uma barra de rolagem na tela
 - Text usaremos para criar o titulo e os textos da pagina
