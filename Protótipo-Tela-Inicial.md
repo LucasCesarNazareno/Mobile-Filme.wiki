@@ -4,6 +4,7 @@
 
 Explicação tela inicial: 
 
+A tela inicial apresenta o título do filme e as opções de acesso às informações do filme.
 
 - Scaffold ciar a extrutura basica da tela usaremos para mudar a cor do fundo
 - SingleChildScrollView usaremos pra criar uma barra de rolagem na tela
