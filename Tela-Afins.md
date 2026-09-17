@@ -6,7 +6,7 @@
 Explicação tela afins:
 A tela apresenta links relacionados ao filme e aos artistas, permitindo acessar páginas externas.
 
-- Scaffold ciar a extrutura basica da tela usaremos para mudar a cor do fundo
+- Scaffold cria a extrutura basica da tela usaremos para mudar a cor do fundo
 - SingleChildScrollView usaremos pra criar uma barra de rolagem na tela
 - Text usaremos para criar o titulo da pagina
 - AppBar usaremos pra criar uma barra de navegação no topo da tela pra poder voltar a pagina anterior
