@@ -3,6 +3,8 @@
 <img width="414" height="742" alt="WhatsApp Image 2026-09-02 at 20 54 30" src="https://github.com/user-attachments/assets/239fc77e-97c0-46b7-a9bf-4364e7514d20" />
 
 Explicação tela dados:
+A tela apresenta informações como ano, duração, direção, roteiro, orçamento e nota.
+
 - Scaffold ciar a extrutura basica da tela usaremos para mudar a cor do fundo
 - SingleChildScrollView usaremos pra criar uma barra de rolagem na tela
 - Text usaremos para criar o titulo e os textos da pagina
