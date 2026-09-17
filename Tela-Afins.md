@@ -6,10 +6,10 @@
 Explicação tela afins:
 A tela apresenta links relacionados ao filme e aos artistas, permitindo acessar páginas externas.
 
-- Scaffold cria a extrutura basica da tela usaremos para mudar a cor do fundo
+- Scaffold cria a estrutura basica da tela usaremos para mudar a cor do fundo
 - SingleChildScrollView usaremos pra criar uma barra de rolagem na tela
-- Text usaremos para criar o titulo da pagina
-- AppBar usaremos pra criar uma barra de navegação no topo da tela pra poder voltar a pagina anterior
-- Image.asset usaremos para por as imagens da pagina
+- Text usaremos para criar o título da página
+- AppBar usaremos pra criar uma barra de navegação no topo da tela pra poder voltar a página anterior
+- Image.asset usaremos para por as imagens da página
 - Column usaremos para deixar as imagens organizados na vertical
-- Navigator.push/MaterialPageRoute usaremos para clicar nas imagens do menu para navegarmos para o link escolido
+- Navigator.push/MaterialPageRoute usaremos para clicar nas imagens do menu para navegarmos para o link escolhido
