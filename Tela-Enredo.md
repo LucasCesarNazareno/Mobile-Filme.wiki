@@ -5,6 +5,8 @@
 Explicação enredo:
 A tela apresenta o resumo da história do filme.
 
+Apresentar o enredo do filme para que o usuário possa conhecer A História Sem Fim.
+
 - Scaffold ciar a extrutura basica da tela usaremos para mudar a cor do fundo
 - SingleChildScrollView usaremos pra criar uma barra de rolagem na tela
 - Text usaremos para criar o titulo e os textos da pagina
