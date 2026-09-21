@@ -13,8 +13,13 @@ A tela apresenta informações adicionais sobre o filme.
 - Row usaremos para organizar as imagens das estrelas e os textos na horizontal
 - Column usaremos para deixar os elementos como os textos e imagens organizados na vertical
 - Container usaremos pra criar uma caixa azul envolta dos textos do enredo
+### Classes...
+- Classe CuriosidadesPage: É responsável pela tela de curiosidades.
+- Método build(): Monta os elementos visuais da tela.
+- ModalRoute.of(context): Recebe os dados enviados pela tela inicial.
+- settings.arguments: Recebe o parâmetro Curiosidades.
 
-- Código das curiosidades 
+### Código das curiosidades 
 
 import 'package:flutter/material.dart';
 
