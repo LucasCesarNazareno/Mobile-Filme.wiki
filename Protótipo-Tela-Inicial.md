@@ -8,7 +8,7 @@ A tela inicial apresenta o título do filme e as opções de acesso às informa�
 
 Ela apresenta o aplicativo e permite que o usuário acesse as diferentes informações sobre o filme.
 
-- Código da tela inicial
+### Código da tela inicial
 
 
 import 'package:flutter/material.dart';
