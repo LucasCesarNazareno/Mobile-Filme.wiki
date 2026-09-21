@@ -15,8 +15,24 @@ A tela apresenta os personagens, as pessoas que interpretam eles e outras inform
 - Navigator.push/MaterialPageRoute usaremos para clicar nas imagens do menu para navegarmos para a pagina escolido
 - Row usaremos para organizar as imagens e o texto na horizontal
 - Container usaremos pra criar uma caixa azul envolta dos textos do enredo
+### Classes...
 
-- Código do elenco
+- Classe ElencoPage: É responsável pela tela do elenco.
+- Classe _ElencoPageState: Controla o estado da tela e os dados carregados do JSON.
+- Atributo elenco: List elenco = [];
+É utilizado para armazenar a lista de atores carregada do arquivo JSON.
+- Método initState(): É executado quando a tela é iniciada e chama o método responsável por carregar os dados.
+- Método carregarJson(): É responsável por carregar o arquivo assets/elenco.json.
+- rootBundle.loadString(): É utilizado para ler o conteúdo do arquivo JSON.
+- json.decode(): É utilizado para transformar os dados do JSON em uma lista que pode ser utilizada pelo aplicativo.
+- setState(): Atualiza a tela depois que os dados são carregados.
+- ator["imagem"]: Utilizado para pegar a imagem de cada ator.
+- ator["nome"]: Utilizado para pegar o nome do personagem.
+- ator["ator"]: Utilizado para pegar o nome do ator.
+- ator["filmes"]: Utilizado para pegar os filmes relacionados ao ator.
+- ator["nascimento"]: Utilizado para pegar a data de nascimento.
+
+### Código do elenco
 
 import 'dart:convert';
 import 'package:flutter/material.dart';
