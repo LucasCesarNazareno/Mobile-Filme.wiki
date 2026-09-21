@@ -216,3 +216,16 @@ class _MainAppState extends State<MainApp> {
 - Image.asset usaremos para por as imagens dos botoes do menu
 - Navigator.push/MaterialPageRoute usaremos para clicar nas imagens do menu para navegarmos para a pagina escolida
 
+
+### Classes...
+
+- Classe MainApp: É a classe principal da tela inicial e é responsável por criar a tela que será apresentada quando o aplicativo for iniciado.
+
+
+- Classe _MainAppState: É utilizada para construir a interface da tela inicial.
+
+- Método build(): É responsável por montar os elementos visuais da tela.
+
+- Navigator.push: É utilizado para realizar a navegação para outra tela quando o usuário toca em uma das opções do menu.
+- MaterialPageRoute: É utilizado para definir qual página será aberta através do Navigator.push.
+- RouteSettings: É utilizado em algumas das navegações para enviar o nome da tela como parâmetro.
