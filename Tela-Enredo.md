@@ -16,7 +16,15 @@ Apresentar o enredo do filme para que o usuário possa conhecer A História Sem 
 - Column usaremos para deixar os elementos como os textos e imagens organizados na vertical
 - Container usaremos pra criar uma caixa azul envolta dos textos do enredo
 
-- Código do enredo
+### classes
+
+- Classe EnredoPage: É responsável pela tela de enredo.
+- Método build(): É responsável por montar os elementos da tela.
+- ModalRoute.of(context): É utilizado para receber o parâmetro enviado pela tela inicial.
+- settings.arguments: É utilizado para receber o nome da tela enviado através do RouteSettings.
+- Navigator / AppBar: A navegação de retorno é realizada pela estrutura padrão da AppBar.
+
+### Código do enredo
 
 import 'package:flutter/material.dart';
 
