@@ -14,8 +14,12 @@ A tela apresenta informações como ano, duração, direção, roteiro, orçamen
 - Column usaremos para deixar os elementos como os textos e imagens organizados na vertical
 - Container usaremos pra criar uma caixa azul envolta dos textos do enredo
 
+### Classes...
+- Classe DadosPage: É responsável pela tela de dados técnicos.
+- Método build(): É responsável por montar os elementos da tela.
+- Atributos de imagem: Os caminhos das imagens são utilizados pelo Image.asset para carregar os arquivos presentes na pasta img.
 
-- Código do dados 
+### Código do dados 
 
 import 'package:flutter/material.dart';
 
