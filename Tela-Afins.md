@@ -13,8 +13,15 @@ A tela apresenta links relacionados ao filme e aos artistas, permitindo acessar 
 - Image.asset usaremos para por as imagens da página
 - Column usaremos para deixar as imagens organizados na vertical
 - Navigator.push/MaterialPageRoute usaremos para clicar nas imagens do menu para navegarmos para o link escolhido
+### Classes...
+- Classe AfinsPage: É responsável pela tela de links.
+- Método mostrarLink(): Recebe o título e o endereço do link e apresenta essas informações dentro de um AlertDialog.
+- O método recebe: BuildContext context, String titulo, String link
+- showDialog(): É utilizado para abrir a janela com o link.
+- Navigator.pop(): É utilizado no botão Fechar para fechar a janela.
+- GestureDetector: Chama o método mostrarLink() quando o usuário toca em uma das imagens.
 
-- Código de afins
+### Código de afins
 
 import 'package:flutter/material.dart';
 
